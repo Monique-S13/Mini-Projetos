@@ -1,3 +1,6 @@
 [submodule "Calculadora-IMC"]
 	path = Calculadora-IMC
 	url = https://github.com/Monique-S13/Calculadora-IMC.git
+[submodule "To-Do-List"]
+	path = To-Do-List
+	url = https://github.com/Monique-S13/To-Do-List.git
